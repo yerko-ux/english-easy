@@ -1,0 +1,7 @@
+/* Estilos de la app, separados por zona. El orden importa: base primero. */
+@import "./base.css";
+@import "./diseno.css";
+@import "./inicio.css";
+@import "./ejercicio.css";
+@import "./competencias.css";
+@import "./karaoke.css";

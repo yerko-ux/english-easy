@@ -1,0 +1,302 @@
+/* Colores, botones, campos, pestanas, barras y mensajes: lo que usa toda la app */
+
+/* ===== Colores (cambialos aqui y se actualiza toda la app) ===== */
+:root {
+  --verde: #58cc02;
+  --verde-oscuro: #46a302;
+  --verde-claro: #d7ffb8;
+  --azul: #1cb0f6;
+  --azul-oscuro: #1899d6;
+  --azul-claro: #ddf4ff;
+  --rojo: #ff4b4b;
+  --rojo-oscuro: #ea2b2b;
+  --rojo-claro: #ffdfe0;
+  --amarillo: #ffc800;
+  --amarillo-claro: #fff7d6;
+  --texto: #3c3c3c;
+  --gris: #8a8a8a;
+  --borde: #e5e5e5;
+  --fondo: #f7f7f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", system-ui, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+a {
+  color: var(--azul-oscuro);
+}
+
+h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Tarjetas ===== */
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  background: white;
+  border: 2px solid var(--borde);
+  border-radius: 20px;
+}
+.tarjeta-angosta {
+  width: 100%;
+  max-width: 440px;
+  margin: 24px auto 0;
+}
+
+/* ===== Pestanas (niveles, login, modo...) ===== */
+.pestanas,
+.grupo-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.grupo-botones {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.grupo-botones legend {
+  margin-bottom: 6px;
+  font-weight: 800;
+}
+.pestana {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px;
+  font: inherit;
+  font-weight: 800;
+  color: var(--gris);
+  background: white;
+  border: 2px solid var(--borde);
+  border-bottom-width: 4px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.pestana small {
+  font-size: 12px;
+}
+.pestana.activa {
+  color: var(--azul-oscuro);
+  background: var(--azul-claro);
+  border-color: var(--azul);
+}
+
+/* ===== Barra de progreso ===== */
+.barra {
+  height: 14px;
+  background: var(--borde);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.barra-chica {
+  height: 8px;
+}
+.barra-relleno {
+  height: 100%;
+  background: var(--verde);
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+.encabezado-leccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ===== Botones ===== */
+.boton {
+  padding: 12px 18px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.05s;
+}
+.boton:active:not(:disabled) {
+  transform: translateY(3px);
+}
+.boton:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.boton-verde {
+  color: white;
+  background: var(--verde);
+  box-shadow: 0 4px 0 var(--verde-oscuro);
+}
+.boton-azul {
+  color: white;
+  background: var(--azul);
+  box-shadow: 0 4px 0 var(--azul-oscuro);
+}
+.boton-borde {
+  color: var(--azul-oscuro);
+  background: white;
+  border: 2px solid var(--borde);
+  box-shadow: 0 3px 0 var(--borde);
+}
+.boton-blanco {
+  color: var(--texto);
+  background: white;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.15);
+}
+.boton-chico {
+  padding: 8px 14px;
+  font-size: 14px;
+}
+.boton-flecha {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  color: white;
+  background: var(--azul);
+  box-shadow: 0 4px 0 var(--azul-oscuro);
+}
+.fila {
+  display: flex;
+  gap: 10px;
+}
+/* Solo dentro de una fila horizontal los elementos se reparten el ancho */
+.fila > .campo,
+.fila > .boton-azul,
+.fila > .boton-borde {
+  flex: 1;
+}
+
+/* ===== Campos de formulario ===== */
+.campo {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 16px;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  background: var(--fondo);
+  border: 2px solid var(--borde);
+  border-radius: 14px;
+  outline: none;
+}
+.campo:focus {
+  border-color: var(--azul);
+}
+.campo-error {
+  background: var(--rojo-claro);
+  border-color: var(--rojo);
+  animation: temblar 0.3s;
+}
+.campo-codigo {
+  font-size: 28px;
+  letter-spacing: 6px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 800;
+}
+.formulario small {
+  color: var(--gris);
+  font-weight: 700;
+}
+
+@keyframes temblar {
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+/* ===== Pistas y mensajes ===== */
+.pista {
+  margin: 0;
+  padding: 10px 14px;
+  background: var(--amarillo-claro);
+  border: 2px solid var(--amarillo);
+  border-radius: 12px;
+}
+.mensaje {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  font-weight: 800;
+  border-radius: 14px;
+}
+.mensaje-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.mensaje-bien {
+  color: var(--verde-oscuro);
+  background: var(--verde-claro);
+}
+.mensaje-mal {
+  color: var(--rojo-oscuro);
+  background: var(--rojo-claro);
+}
+.mensaje-info {
+  color: var(--azul-oscuro);
+  background: var(--azul-claro);
+}
+.palabras-fallidas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.palabras-fallidas span {
+  padding: 2px 10px;
+  background: white;
+  border-radius: 99px;
+}
+
+/* ===== Pantallas chicas (celular) ===== */
+@media (max-width: 640px) {
+  .fila {
+    flex-wrap: wrap;
+  }
+  .titulo {
+    font-size: 22px;
+  }
+}

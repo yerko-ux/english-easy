@@ -1,0 +1,13 @@
+node_modules
+dist
+
+# Node.js portable que descarga INICIAR.bat
+.herramientas
+
+# Contrasenas y claves: nunca se suben al repositorio
+.env
+
+# Base de datos embebida (PGlite) de cada computadora
+datos-locales
+
+*.log

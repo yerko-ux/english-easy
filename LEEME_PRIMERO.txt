@@ -1,0 +1,34 @@
+==============================================================
+  ENGLISH EASY v1.1.0 - English learning app
+==============================================================
+
+WHAT YOU NEED
+  - Windows
+  - Google Chrome or Microsoft Edge
+  - Internet connection (the first launch downloads required files; the microphone also uses it)
+
+HOW TO RUN THE APP
+  1. If you received a ZIP file, right-click it and choose Extract All.
+  2. Double-click INICIAR.bat. If Windows displays a warning, choose More info -> Run anyway.
+  3. On first launch, choose your database option if prompted:
+       - 1 = PostgreSQL (enter the password you created during installation).
+       - 2 = built-in database (no password required).
+  4. The app opens in your browser. Create an account and sign in.
+
+Keep the black terminal window open while using the app. Close it to stop the app.
+
+MAIN ACTIVITIES
+  - Emoji Flash Cards, Sentences, Questions & Answers, and Common Phrases.
+  - Build Questions: learn English question structures step by step.
+  - Karaoke Practice: paste lyrics, optionally add an audio track, and practice by difficulty.
+  - Basic: one lyric line at a time. Intermediate: one paragraph at a time. Advanced: the full song.
+
+MICROPHONE TIPS
+  - Use Chrome or Edge and allow microphone access.
+  - For karaoke with a backing track, use headphones.
+  - Rhythm feedback is an estimated pacing score based on duration and BPM.
+
+IF YOU CHANGE THE CODE
+  Close the terminal window and run INICIAR.bat again.
+
+To switch databases, double-click CAMBIAR_BASE_DE_DATOS.bat.

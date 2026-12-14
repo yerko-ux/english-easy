@@ -1,0 +1,11 @@
+{
+  // Compilacion de produccion: TypeScript -> JavaScript en backend/dist
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": "src",
+    "outDir": "dist",
+    "sourceMap": true
+  },
+  "include": ["src"]
+}

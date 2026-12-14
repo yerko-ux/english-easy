@@ -1,0 +1,86 @@
+/* Competencias: formularios, tablas, codigo y ranking */
+
+/* ===== Competencias ===== */
+.dos-columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+.tabla th {
+  padding: 8px;
+  text-align: left;
+  font-size: 13px;
+  color: var(--gris);
+  border-bottom: 2px solid var(--borde);
+}
+.tabla td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--borde);
+  font-weight: 700;
+}
+.codigo {
+  font-family: Consolas, monospace;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+.cabecera-competencia {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+}
+.codigo-grande {
+  margin-top: 4px;
+  padding: 8px 16px;
+  font-family: Consolas, monospace;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 6px;
+  color: var(--azul-oscuro);
+  background: var(--azul-claro);
+  border: 2px dashed var(--azul);
+  border-radius: 14px;
+  cursor: pointer;
+}
+.datos-competencia {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 4px 14px;
+  margin: 0;
+}
+.datos-competencia dt {
+  color: var(--gris);
+  font-weight: 800;
+}
+.datos-competencia dd {
+  margin: 0;
+  font-weight: 800;
+}
+.aviso-juego {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  background: var(--amarillo-claro);
+  border-radius: 14px;
+}
+.aviso-juego p {
+  margin: 0;
+}
+.tabla-ranking .puesto {
+  font-size: 20px;
+}
+.fila-mia td {
+  background: var(--azul-claro);
+}
+
+/* ===== Pantallas chicas (celular) ===== */
+@media (max-width: 640px) {
+  .dos-columnas {
+    grid-template-columns: 1fr;
+  }
+}

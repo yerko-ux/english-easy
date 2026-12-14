@@ -1,0 +1,116 @@
+/* Pantalla de inicio (5 opciones) y eleccion de nivel y modalidad */
+
+/* ===== Pantalla de inicio: las 5 opciones ===== */
+.grilla-opciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+}
+.opcion-principal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px;
+  font: inherit;
+  text-align: left;
+  color: var(--texto);
+  text-decoration: none;
+  background: white;
+  border: 2px solid var(--borde);
+  border-bottom-width: 5px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition:
+    transform 0.1s,
+    border-color 0.1s;
+}
+.opcion-principal:hover {
+  border-color: var(--azul);
+  transform: translateY(-2px);
+}
+.opcion-principal strong {
+  font-size: 19px;
+  font-weight: 900;
+}
+.opcion-principal small {
+  color: var(--gris);
+  font-weight: 700;
+}
+.opcion-icono {
+  font-size: 38px;
+}
+.opcion-bloqueada {
+  opacity: 0.75;
+  background: var(--fondo);
+}
+.etiqueta {
+  align-self: flex-start;
+  padding: 4px 10px;
+  font-size: 13px;
+  font-weight: 900;
+  color: #8a6a00;
+  background: var(--amarillo-claro);
+  border: 2px solid var(--amarillo);
+  border-radius: 99px;
+}
+
+/* ===== Elegir nivel y modalidad ===== */
+.lista-modalidades {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.tarjeta-modalidad {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  color: var(--texto);
+  text-decoration: none;
+  border: 2px solid var(--borde);
+  border-bottom-width: 4px;
+  border-radius: 16px;
+}
+.tarjeta-modalidad:hover {
+  border-color: var(--verde);
+}
+.tarjeta-modalidad strong {
+  display: block;
+  font-size: 18px;
+}
+.tarjeta-modalidad small {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--gris);
+  font-weight: 700;
+}
+.contador {
+  font-weight: 900;
+  color: var(--verde-oscuro);
+}
+
+.selector-dificultad { display: flex; flex-wrap: wrap; gap: 8px; }
+.selector-dificultad a { flex: 1; text-align: center; text-decoration: none; }
+.progreso-secuencial { text-align: center; font-size: 13px; }
+
+/* Question-building and karaoke activities */
+.question-lesson-card { display: flex; flex-direction: column; gap: 10px; padding: 16px; background: var(--fondo); border-radius: 16px; }
+.question-pattern { display: flex; flex-direction: column; gap: 4px; padding: 12px; background: white; border: 1px solid var(--borde); border-radius: 12px; }
+.question-pattern strong, .question-input-label { font-weight: 900; }
+.question-pattern span { color: var(--azul-oscuro); font-weight: 800; }
+.question-example { border-color: var(--verde); }
+.question-input-label { margin-bottom: -8px; }
+.song-setup { display: flex; flex-direction: column; gap: 12px; }
+.song-setup label { display: flex; flex-direction: column; gap: 6px; font-weight: 800; }
+.song-lyrics { resize: vertical; min-height: 150px; font-family: inherit; }
+.song-controls { display: grid; grid-template-columns: minmax(110px, 0.6fr) minmax(220px, 1.4fr); gap: 12px; }
+.song-file { font-size: 14px; }
+.song-audio { width: 100%; }
+.song-lyric-target { padding: 22px 16px; color: var(--azul-oscuro); background: var(--azul-claro); border-radius: 16px; font-size: 22px; font-weight: 900; line-height: 1.5; text-align: center; white-space: pre-wrap; }
+.song-score { display: flex; flex-direction: column; gap: 10px; padding: 16px; background: var(--fondo); border-radius: 16px; }
+.song-score h2 { margin: 0; }
+.song-score-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.song-score-grid span { padding: 12px; background: white; border-radius: 12px; }
+.song-note { font-size: 12px; line-height: 1.5; }
+@media (max-width: 640px) { .song-controls { grid-template-columns: 1fr; } .song-score-grid { grid-template-columns: 1fr 1fr; } }

@@ -1,0 +1,8 @@
+node_modules
+dist
+datos-locales
+docs
+package-lock.json
+*.sql
+.herramientas
+*.bat

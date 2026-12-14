@@ -1,0 +1,31 @@
+{
+  "name": "english-easy",
+  "private": true,
+  "version": "1.1.0",
+  "description": "App tipo Duolingo para aprender inglés: práctica por categorías y niveles, login y competencias con ranking.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "iniciar": "node scripts/iniciar.mjs",
+    "dev": "concurrently -k -n api,web -c blue,green \"npm:dev -w backend\" \"npm:dev -w frontend\"",
+    "build": "npm run build -w frontend && npm run build -w backend",
+    "start": "npm start -w backend",
+    "bd:reiniciar": "npm run bd:reiniciar -w backend",
+    "test": "npm test -w backend && npm test -w frontend && node --test scripts/lanzador/lanzador.test.mjs",
+    "verificar": "npm run tipos -w backend && npm run tipos -w frontend && npm run lint && npm test",
+    "lint": "eslint .",
+    "formato": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.0",
+    "concurrently": "^9.2.0",
+    "eslint": "^9.30.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.3.0",
+    "prettier": "^3.6.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.35.0"
+  }
+}
